@@ -31,7 +31,7 @@ set shiftround
 set shiftwidth=4
 set shortmess=aoOtI
 set smartcase
-set spell
+"set spell
 set spellcapcheck=
 set spelllang=en_gb
 set synmaxcol=1000
