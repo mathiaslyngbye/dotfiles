@@ -1,0 +1,19 @@
+{
+    "vim.useSystemClipboard": true,
+
+    "vim.hlsearch": true,
+    "vim.incsearch": true,
+    "vim.ignorecase": true,
+    "vim.smartcase": true,
+
+    "vim.handleKeys": {
+        "<C-f>": false,
+        "<C-b>": false,
+        "<C-p>": false,
+        "<C-n>": false,
+        "<C-tab>": false,
+        "<C-S-tab>": false,
+        "<C-s>": false,
+        "<C-z>": false
+    }
+}
