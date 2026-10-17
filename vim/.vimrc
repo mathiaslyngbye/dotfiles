@@ -4,10 +4,14 @@ syntax on
 
 " Optional theme
 set background=dark
+colorscheme torte
 
 " Color tweaks
 highlight Normal ctermbg=none
 highlight MatchParen ctermbg=darkmagenta ctermfg=black
+highlight CursorLine cterm=NONE ctermbg=236 ctermfg=NONE
+highlight CursorColumn cterm=NONE ctermbg=236 ctermfg=NONE
+highlight CursorLineNr cterm=bold ctermbg=236 ctermfg=yellow
 
 " Settings
 set autoindent
